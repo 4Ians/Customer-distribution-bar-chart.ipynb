@@ -1,0 +1,18 @@
+import matplotlib.pyplot as plt
+import numpy as np  
+
+days = ["mon", "tue", "wed", "thur", "fri"]
+y1 = [57, 50, 49, 55, 47]  
+y2 = [43, 50, 51, 45, 43]  
+
+x = np.arange(len(days))  
+width = 0.4  
+
+plt.bar(x - width/2, y1, width, label="morning")
+plt.bar(x + width/2, y2, width, label="evening")
+plt.xticks(x, days)
+plt.xlabel("Days")
+plt.ylabel("Customers")
+plt.title("Customer Distribution Bar Chart")
+plt.legend()
+plt.show()
